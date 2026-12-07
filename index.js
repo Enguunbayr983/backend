@@ -26,9 +26,9 @@ app.get("/names", (req, res) => {
   res.json(names);
 });
 
-app.get("/drink", (req, res) => {
-  const drink = MENU.map((menu) => menu.drink);
-  res.json(drink);
+app.get("/juice", (req, res) => {
+  const juice = MENU.filter((menu) => menu.type === "drink");
+  res.json(juice);
 });
 
 app.get("/popular", (req, res) => {
